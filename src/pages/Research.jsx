@@ -25,7 +25,7 @@ export default function Research() {
     },
     {
       title: "Hydroclimate Extremes",
-      text: "Detecting multidecadal droughts and pluvial phases, including the finding that the spring of 2022 was the driest in nearly four centuries.",
+      text: "Detecting multidecadal droughts and pluvial phases, including the finding that the last two decades were the driest period, and 2022 the driest spring, in nearly four centuries of reconstructed spring precipitation in the Western Himalayas.",
       details:
         "Using long-term reconstructions, I identify extreme events that affect agriculture, river flows, and water security, providing insights into potential future risks.",
       img: "./images/icons/dr.jpg",
