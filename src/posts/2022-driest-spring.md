@@ -3,7 +3,7 @@ title: "2022: The Driest Spring in Nearly Four Centuries"
 slug: 2022-driest-spring
 date: 2026-12-01
 summary: What a 396-year tree-ring reconstruction from Lahaul reveals about the spring drought of 2022 and the drying of recent decades.
-image: /images/FMAM.png
+image: /img/fmam.webp
 imageAlt: Reconstructed February to May precipitation for Lahaul, 1627 to 2022
 ogImage: /og/2022-driest-spring.jpg
 order: 3

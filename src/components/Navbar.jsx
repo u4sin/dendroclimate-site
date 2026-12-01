@@ -1,61 +1,74 @@
 import { useEffect, useState } from "react";
-import { NavLink } from "react-router-dom";
+import { NavLink, useLocation } from "react-router-dom";
+import { Menu, X, Sun, Moon } from "lucide-react";
+
+const links = [
+  { to: "/research", label: "Research" },
+  { to: "/publications", label: "Publications" },
+  { to: "/fieldwork", label: "Fieldwork" },
+  { to: "/blog", label: "Blog" },
+  { to: "/aboutme", label: "About" },
+  { to: "/contact-cv", label: "Contact" },
+];
 
 export default function Navbar({ theme, toggleTheme }) {
   const [open, setOpen] = useState(false);
+  const { pathname } = useLocation();
 
-  // lock body scroll when open
+  useEffect(() => setOpen(false), [pathname]);
+
   useEffect(() => {
     document.body.classList.toggle("no-scroll", open);
-    return () => document.body.classList.remove("no-scroll");
+    if (!open) return undefined;
+    const onKey = (e) => e.key === "Escape" && setOpen(false);
+    window.addEventListener("keydown", onKey);
+    return () => {
+      window.removeEventListener("keydown", onKey);
+      document.body.classList.remove("no-scroll");
+    };
   }, [open]);
 
-  // close on Escape
-  useEffect(() => {
-    const onKey = (e) => e.key === "Escape" && setOpen(false);
-    if (open) window.addEventListener("keydown", onKey);
-    return () => window.removeEventListener("keydown", onKey);
-  }, [open]);
+  const nextTheme = theme === "light" ? "dark" : "light";
 
   return (
-    <nav className="navbar" role="navigation" aria-label="Main">
-      <div className="container navbar-inner">
-        {/* Brand */}
-        <NavLink to="/" className="brand-link" aria-label="Home">
-          <img src="/logo-dendroclimate.png" alt="Dendroclimate" className="brand-logo" />
-          <span className="brand-name">Dendroclimate</span>
+    <header className="site-header">
+      <nav className="container nav" aria-label="Main">
+        <NavLink to="/" className="brand">
+          <img src="/logo-dendroclimate.png" alt="" className="brand-logo" width="28" height="28" />
+          <span className="brand-name">Pushpendra Pandey</span>
         </NavLink>
 
-        {/* Toggle (mobile) */}
-        <button
-          className="nav-toggle"
-          aria-expanded={open}
-          aria-controls="navmenu"
-          aria-label={open ? "Close menu" : "Open menu"}
-          onClick={() => setOpen(v => !v)}
-        >
-          ☰
-        </button>
-
-        {/* Slide-out links */}
-        <div id="navmenu" className={`nav-links ${open ? "open" : ""}`}>
-          <NavLink to="/" onClick={() => setOpen(false)}>Home</NavLink>
-          <NavLink to="/research" onClick={() => setOpen(false)}>Research</NavLink>
-          <NavLink to="/aboutme" onClick={() => setOpen(false)}>About Me</NavLink>
-          <NavLink to="/blog" onClick={() => setOpen(false)}>Blog</NavLink>
-          <NavLink to="/publications" onClick={() => setOpen(false)}>Publications</NavLink>
-          <NavLink to="/fieldwork" onClick={() => setOpen(false)}>Fieldwork</NavLink>
-          <NavLink to="/contact-cv" onClick={() => setOpen(false)}>Contact</NavLink>
-
-          {/* Theme toggle inside drawer on mobile */}
-          <button onClick={toggleTheme} className="btn ghost mt-2">
-            {theme === "light" ? "🌙 Dark Mode" : "☀️ Light Mode"}
-          </button>
+        <div id="nav-menu" className={`nav-links${open ? " open" : ""}`}>
+          {links.map((l) => (
+            <NavLink key={l.to} to={l.to} className="nav-link">
+              {l.label}
+            </NavLink>
+          ))}
         </div>
 
-        {/* Dim background when menu is open (click to close) */}
-        {open && <button className="nav-overlay" aria-hidden="true" onClick={() => setOpen(false)} />}
-      </div>
-    </nav>
+        <div className="nav-actions">
+          <button
+            type="button"
+            className="icon-btn"
+            onClick={toggleTheme}
+            aria-label={`Switch to ${nextTheme} theme`}
+            title={`Switch to ${nextTheme} theme`}
+          >
+            {theme === "light" ? <Moon size={18} aria-hidden="true" /> : <Sun size={18} aria-hidden="true" />}
+          </button>
+          <button
+            type="button"
+            className="icon-btn nav-toggle"
+            aria-expanded={open}
+            aria-controls="nav-menu"
+            aria-label={open ? "Close menu" : "Open menu"}
+            onClick={() => setOpen((v) => !v)}
+          >
+            {open ? <X size={20} aria-hidden="true" /> : <Menu size={20} aria-hidden="true" />}
+          </button>
+        </div>
+      </nav>
+      {open && <div className="nav-overlay" aria-hidden="true" onClick={() => setOpen(false)} />}
+    </header>
   );
 }

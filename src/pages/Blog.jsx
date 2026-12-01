@@ -9,21 +9,28 @@ export default function Blog() {
     <Section
       title="Blog"
       lead="I write here about Himalayan climate, tree rings and the atmosphere, for readers within and beyond the research community."
+      narrow
     >
       {posts.length === 0 ? (
-        <p className="blog-empty">The first posts are in preparation.</p>
+        <p className="muted">The first posts are in preparation.</p>
       ) : (
-        <div className="blog-grid">
+        <ul className="post-list post-list-full">
           {posts.map((post) => (
-            <Link key={post.slug} to={`/blog/${post.slug}`} className="blog-card blog-card-link">
-              {post.status === "draft" && <span className="draft-badge">Draft: local preview only</span>}
-              <h3 className="blog-title">{post.title}</h3>
-              <p className="blog-meta">{formatDate(post.date)}</p>
-              <p className="blog-subtitle">{post.summary}</p>
-              <span className="read-more-btn" aria-hidden="true">Read post</span>
-            </Link>
+            <li key={post.slug}>
+              {post.image && (
+                <Link to={`/blog/${post.slug}`} className="post-list-thumb" tabIndex={-1} aria-hidden="true">
+                  <img src={post.image} alt="" loading="lazy" decoding="async" />
+                </Link>
+              )}
+              <div>
+                {post.status === "draft" && <span className="draft-badge">Draft: local preview only</span>}
+                <Link to={`/blog/${post.slug}`} className="post-list-title">{post.title}</Link>
+                <span className="post-list-date">{formatDate(post.date)}</span>
+                <p>{post.summary}</p>
+              </div>
+            </li>
           ))}
-        </div>
+        </ul>
       )}
     </Section>
   );

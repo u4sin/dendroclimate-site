@@ -3,8 +3,8 @@ title: Western Disturbances Explained
 slug: western-disturbances-explained
 date: 2026-12-01
 summary: Why winter storms that travel from the west matter so much for water in the Himalaya and northern India.
-image: /images/icons/hs.jpg
-imageAlt: Snow-covered Himalayan peak at sunset
+image: /img/margan.webp
+imageAlt: Mountain road beneath clouds near Margan Top, Kashmir
 ogImage: /og/western-disturbances-explained.jpg
 order: 2
 ---

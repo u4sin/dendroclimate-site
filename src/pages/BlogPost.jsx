@@ -18,9 +18,9 @@ export default function BlogPost() {
   if (!post) return <NotFound />;
 
   return (
-    <Section>
+    <Section narrow>
       <article className="post">
-        <p className="post-back"><Link to="/blog">← All posts</Link></p>
+        <p className="post-back"><Link to="/blog">All posts</Link></p>
         {post.status === "draft" && <p className="draft-badge">Draft: not published on the live site</p>}
         <h1 className="post-title">{post.title}</h1>
         <p className="post-meta">Pushpendra Pandey · {formatDate(post.date)}</p>

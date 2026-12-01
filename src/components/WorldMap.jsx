@@ -1,20 +1,12 @@
-// Optional: remove if you don’t want maps
-import { MapContainer, TileLayer, Marker, Popup } from 'react-leaflet';
-//import 'leaflet/dist/leaflet.css';
-import '../leaflet-icon-fix';   // no exports; it patches L.Icon.Default
+import { MapContainer, TileLayer, Marker, Popup } from "react-leaflet";
+import "../leaflet-icon-fix";
 
-
-export default function WorldMap({ points = [] }) {
+export default function WorldMap({ points = [], center = [32, 77], zoom = 5 }) {
   return (
-    <div className="card map-wrap" style={{ padding: 8 }}>
-      <MapContainer
-        className="leaflet-map"               // ← add this
-        center={[20, 0]}
-        zoom={2}
-        style={{ height: 360, width: "100%" }} // z-index via CSS (cleaner)
-      >
+    <div className="map-wrap">
+      <MapContainer className="leaflet-map" center={center} zoom={zoom} scrollWheelZoom={false}>
         <TileLayer
-          attribution="&copy; OpenStreetMap contributors"
+          attribution='&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
           url="https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png"
         />
         {points.map((p) => (

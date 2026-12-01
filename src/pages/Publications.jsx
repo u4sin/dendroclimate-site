@@ -74,8 +74,8 @@ export default function Publications() {
   const years = [...new Set(journalArticles.map((p) => p.year))].sort((a, b) => b - a);
 
   return (
-    <Section title="Publications" lead="My name is shown in bold.">
-      <h2 className="section-subheading">Journal articles</h2>
+    <Section title="Publications" lead="Journal articles, book chapters and manuscripts. My name is shown in bold." narrow>
+      <h2 className="subheading">Journal articles</h2>
       {years.map((y) => (
         <div key={y} className="pub-year-group">
           <h3 className="pub-year">{y}</h3>
@@ -87,17 +87,17 @@ export default function Publications() {
         </div>
       ))}
 
-      <h2 className="section-subheading">Accepted</h2>
+      <h2 className="subheading">Accepted</h2>
       <ul className="pub-list-plain">
         {accepted.map((p) => <Article key={p.title} p={p} />)}
       </ul>
 
-      <h2 className="section-subheading">Book chapters</h2>
+      <h2 className="subheading">Book chapters</h2>
       <ul className="pub-list-plain">
         {bookChapters.map((p) => <Chapter key={p.doi} p={p} />)}
       </ul>
 
-      <h2 className="section-subheading">Under review</h2>
+      <h2 className="subheading">Under review</h2>
       <ul className="pub-list-plain">
         {underReview.map((p) => <Manuscript key={p.title} p={p} />)}
       </ul>

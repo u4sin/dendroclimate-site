@@ -3,7 +3,7 @@ title: The Story in Tree Rings
 slug: the-story-in-tree-rings
 date: 2026-12-01
 summary: How centuries-old Himalayan conifers record past droughts, and how I turn their rings into a climate record.
-image: /images/icons/bcd.JPG
+image: /img/bcd.webp
 imageAlt: Increment borer with an extracted core from a Himalayan conifer
 ogImage: /og/the-story-in-tree-rings.jpg
 order: 1

@@ -1,45 +1,58 @@
-import { useState, useEffect } from 'react';
-import { Routes, Route } from 'react-router-dom';
-import Navbar from './components/Navbar.jsx';
-import Footer from './components/Footer.jsx';
-import PageMeta from './components/PageMeta.jsx';
-import Home from './pages/Home.jsx';
-import Research from './pages/Research.jsx';
-import Aboutme from './pages/Aboutme.jsx';
-import Blog from './pages/Blog.jsx';
-import BlogPost from './pages/BlogPost.jsx';
-import NotFound from './pages/NotFound.jsx';
-import Publications from './pages/Publications.jsx';
-import Fieldwork from './pages/Fieldwork.jsx';
-import ContactCV from './pages/ContactCV.jsx';
+import { useState, useEffect } from "react";
+import { Routes, Route } from "react-router-dom";
+import Navbar from "./components/Navbar.jsx";
+import Footer from "./components/Footer.jsx";
+import PageMeta from "./components/PageMeta.jsx";
+import Home from "./pages/Home.jsx";
+import Research from "./pages/Research.jsx";
+import Aboutme from "./pages/Aboutme.jsx";
+import Blog from "./pages/Blog.jsx";
+import BlogPost from "./pages/BlogPost.jsx";
+import NotFound from "./pages/NotFound.jsx";
+import Publications from "./pages/Publications.jsx";
+import Fieldwork from "./pages/Fieldwork.jsx";
+import ContactCV from "./pages/ContactCV.jsx";
+
+// The theme follows the visitor's system setting until they choose one with
+// the toggle; the choice is then remembered. index.html applies it before the
+// first paint to avoid a flash of the wrong theme.
+function initialTheme() {
+  return document.documentElement.dataset.theme === "dark" ? "dark" : "light";
+}
 
 export default function App() {
-  // Default to light theme if no preference is stored
-  const [theme, setTheme] = useState(() => localStorage.getItem("theme") || "light");
+  const [theme, setTheme] = useState(initialTheme);
 
   useEffect(() => {
-    document.body.classList.remove("light-theme", "dark-theme");
-    document.body.classList.add(theme === "light" ? "light-theme" : "dark-theme");
-    localStorage.setItem("theme", theme);
+    document.documentElement.dataset.theme = theme;
   }, [theme]);
 
-  const toggleTheme = () => setTheme(theme === "light" ? "dark" : "light");
+  const toggleTheme = () => {
+    const next = theme === "light" ? "dark" : "light";
+    setTheme(next);
+    try {
+      localStorage.setItem("theme", next);
+    } catch {
+      /* storage unavailable; the choice lasts for this visit */
+    }
+  };
 
   return (
     <div className="app">
+      <a className="skip-link" href="#main">Skip to content</a>
       <PageMeta />
       <Navbar theme={theme} toggleTheme={toggleTheme} />
-      <main>
+      <main id="main">
         <Routes>
           <Route path="/" element={<Home />} />
           <Route path="/research" element={<Research />} />
           <Route path="/aboutme" element={<Aboutme />} />
+          <Route path="/publications" element={<Publications />} />
           <Route path="/blog" element={<Blog />} />
           <Route path="/blog/:slug" element={<BlogPost />} />
-          {/* Hidden until real content is added: /resources, /teaching-outreach */}
-          <Route path="/publications" element={<Publications />} />
           <Route path="/fieldwork" element={<Fieldwork />} />
           <Route path="/contact-cv" element={<ContactCV />} />
+          {/* Hidden until real content is added: /resources, /teaching-outreach */}
           <Route path="*" element={<NotFound />} />
         </Routes>
       </main>

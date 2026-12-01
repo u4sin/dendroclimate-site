@@ -3,7 +3,7 @@ title: Climate Futures
 slug: climate-futures
 date: 2026-12-01
 summary: How long tree-ring records can be used to test climate models and improve predictions for the Himalaya.
-image: /images/icons/RCP8.5.png
+image: /img/rcp8-5.webp
 imageAlt: Climate model simulations of precipitation anomalies, 1850 to 2100
 ogImage: /og/climate-futures.jpg
 order: 4

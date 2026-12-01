@@ -1,48 +1,36 @@
-import Section from '../components/Section.jsx';
-import { collaborators } from '../data.js';
+import Section from "../components/Section.jsx";
+import { profile, collaborators } from "../data.js";
 
 export default function Aboutme() {
   return (
-    <Section
-      title="Pushpendra Pandey"
-      lead="PhD (AcSIR, 2026) · Birbal Sahni Institute of Palaeosciences, Lucknow"
-    >
-       <div className="about-header">
-        <img
-          src="/images/profile.jpeg"
-          alt="Pushpendra Pandey"
-          className="about-avatar"
-          loading="eager"
-        />
-        <div className="about-header-text">
-      <p className="about-text">
-        My research integrates dendroclimatology, climate modeling, and atmospheric circulation studies
-        to understand hydroclimate variability in the Western Himalayas. I combine tree-ring data with
-        observational records and climate simulations to reconstruct long-term precipitation histories
-        and investigate the dynamics of Western Disturbances. This work helps me assess how large-scale
-        teleconnections and future warming will affect regional water security.
-      </p>
+    <Section title="About" narrow>
+      <div className="about-header">
+        <img src={profile.photo} alt={profile.name} className="about-photo" width="160" height="144" />
+        <div>
+          <p className="about-name">{profile.name}</p>
+          <p className="intro-cred">{profile.credentials}</p>
+        </div>
       </div>
+      <div className="prose">
+        <p>
+          My research integrates dendroclimatology, climate modelling, and atmospheric circulation studies to
+          understand hydroclimate variability in the Western Himalayas. I combine tree-ring data with observational
+          records and climate simulations to reconstruct long-term precipitation histories and investigate the
+          dynamics of Western Disturbances. This work helps me assess how large-scale teleconnections and future
+          warming will affect regional water security.
+        </p>
       </div>
 
-      {/* Collaborators */}
-      <h3 className="collab-heading">Collaborators</h3>
-      <ul className="collab-list space-y-2">
+      <h2 className="subheading">Collaborators</h2>
+      <ul className="people-list">
         {collaborators.map((p) => (
           <li key={p.name}>
-            {p.href ? (
-              <a href={p.href} target="_blank" rel="noopener noreferrer"
-                className="font-semibold underline-offset-2 hover:underline hover:text-primary">
-                {p.name}
-              </a>
-            ) : (
-              <span className="font-semibold">{p.name}</span>
-            )}
-            <span className="text-muted-foreground"> ({p.role})</span>
+            <a href={p.href} target="_blank" rel="noopener noreferrer">{p.name}</a>
+            {p.note && <span className="people-note"> ({p.note})</span>}
+            <span className="people-role">{p.role}</span>
           </li>
         ))}
       </ul>
     </Section>
   );
 }
-
