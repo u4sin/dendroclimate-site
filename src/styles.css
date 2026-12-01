@@ -18,8 +18,9 @@
   --accent-soft: #e8f0ec;
 
   --radius: 6px;
-  --container: 1080px;
-  --narrow: 760px;
+  --container: 1440px;
+  --narrow: 1120px;
+  --measure: 1000px;         /* comfortable line length for running text */
   --header-h: 60px;
   color-scheme: light;
 }
@@ -61,7 +62,7 @@ strong { font-weight: 600; }
 .skip-link { position: absolute; left: -9999px; top: 8px; z-index: 100; background: var(--surface); padding: 8px 12px; border: 1px solid var(--border); }
 .skip-link:focus { left: 8px; }
 
-.container { max-width: var(--container); margin: 0 auto; padding: 0 24px; }
+.container { max-width: var(--container); margin: 0 auto; padding: 0 clamp(20px, 4vw, 48px); }
 .container-narrow { max-width: var(--narrow); }
 
 .app { min-height: 100vh; display: flex; flex-direction: column; }
@@ -115,9 +116,9 @@ main { flex: 1; }
 .section + .section { border-top: 1px solid var(--border); }
 .section-title { font-size: clamp(1.8rem, 3.2vw, 2.3rem); margin-bottom: 0.4em; }
 h2.section-title { font-size: clamp(1.4rem, 2.4vw, 1.7rem); }
-.lead { font-size: 1.1rem; color: var(--muted); max-width: var(--narrow); margin-bottom: 2rem; }
+.lead { font-size: 1.1rem; color: var(--muted); max-width: var(--measure); margin-bottom: 2rem; }
 .subheading { font-size: 1.35rem; margin: 2.5rem 0 1rem; }
-.prose { max-width: var(--narrow); }
+.prose { max-width: var(--measure); }
 .prose p { margin-bottom: 1.1em; }
 .closing { margin-top: 2.5rem; color: var(--muted); }
 .more-link { margin: 1.5rem 0 0; }
@@ -126,12 +127,12 @@ h2.section-title { font-size: clamp(1.4rem, 2.4vw, 1.7rem); }
 
 /* ---------- Home: introduction ---------- */
 .intro { padding: 64px 0 48px; }
-.intro-grid { display: grid; grid-template-columns: 220px 1fr; gap: 40px; align-items: start; }
-.intro-photo { width: 220px; height: auto; border-radius: var(--radius); border: 1px solid var(--border); }
+.intro-grid { display: grid; grid-template-columns: 260px 1fr; gap: 48px; align-items: start; }
+.intro-photo { width: 260px; height: auto; border-radius: var(--radius); border: 1px solid var(--border); }
 .intro-name { font-size: clamp(2rem, 4vw, 2.7rem); margin-bottom: 0.15em; }
 .intro-role { font-family: var(--font-serif); font-size: 1.2rem; color: var(--muted); margin: 0 0 0.2em; }
 .intro-cred { color: var(--muted); font-size: 0.95rem; margin: 0 0 1.2em; }
-.intro-bio { font-size: 1.08rem; max-width: 640px; }
+.intro-bio { font-size: 1.1rem; max-width: var(--measure); }
 .intro-links { list-style: none; padding: 0; margin: 1.2rem 0 0; display: flex; flex-wrap: wrap; gap: 8px 20px; }
 .intro-links a { font-weight: 500; }
 @media (max-width: 640px) {
@@ -141,7 +142,7 @@ h2.section-title { font-size: clamp(1.4rem, 2.4vw, 1.7rem); }
 }
 
 /* ---------- Figures ---------- */
-.figure-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 28px; margin-top: 2rem; }
+.figure-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 32px; margin-top: 2rem; }
 .figure { margin: 0; }
 .figure img { width: 100%; aspect-ratio: 16 / 10; object-fit: contain; background: #fff; border: 1px solid var(--border); border-radius: var(--radius); }
 .figure-photo img { object-fit: cover; background: none; border: 0; }
@@ -153,36 +154,36 @@ h2.section-title { font-size: clamp(1.4rem, 2.4vw, 1.7rem); }
 /* ---------- Publications ---------- */
 .pub-year-group { margin-bottom: 1.25rem; }
 .pub-year { font-family: var(--font-sans); font-size: 0.95rem; font-weight: 600; color: var(--muted); margin: 1.25rem 0 0.6rem; padding-bottom: 0.3rem; border-bottom: 1px solid var(--border); }
-.pub-list-plain { list-style: none; padding: 0; margin: 0 0 1.5rem; max-width: var(--narrow); }
+.pub-list-plain { list-style: none; padding: 0; margin: 0 0 1.5rem; }
 .pub-entry { line-height: 1.6; margin-bottom: 1rem; padding-left: 1rem; border-left: 2px solid var(--border); }
 .pub-entry strong { font-weight: 700; }
 .pub-doi { word-break: break-all; }
 
 /* ---------- Post lists ---------- */
-.post-list { list-style: none; padding: 0; margin: 0; max-width: var(--narrow); }
+.post-list { list-style: none; padding: 0; margin: 0; }
 .post-list li { margin-bottom: 1.5rem; }
 .post-list p { margin: 0.25rem 0 0; color: var(--muted); }
 .post-list-title { font-family: var(--font-serif); font-size: 1.2rem; font-weight: 600; text-decoration: none; color: var(--text); }
 .post-list-title:hover { color: var(--accent); text-decoration: underline; }
 .post-list-date { display: block; font-size: 0.85rem; color: var(--muted); }
-.post-list-full li { display: grid; grid-template-columns: 180px 1fr; gap: 20px; padding-bottom: 1.5rem; border-bottom: 1px solid var(--border); }
-.post-list-thumb img { width: 180px; aspect-ratio: 4 / 3; object-fit: cover; border-radius: var(--radius); border: 1px solid var(--border); background: #fff; }
+.post-list-full li { display: grid; grid-template-columns: 240px 1fr; gap: 20px; padding-bottom: 1.5rem; border-bottom: 1px solid var(--border); }
+.post-list-thumb img { width: 240px; aspect-ratio: 4 / 3; object-fit: cover; border-radius: var(--radius); border: 1px solid var(--border); background: #fff; }
 @media (max-width: 560px) { .post-list-full li { grid-template-columns: 1fr; } .post-list-thumb img { width: 100%; aspect-ratio: 16 / 9; } }
 .draft-badge { display: inline-block; font-size: 0.75rem; font-weight: 600; padding: 2px 8px; border-radius: 4px; margin-bottom: 0.4rem; background: #fff4d6; color: #7a5a00; border: 1px solid #f0d58a; }
 
 /* ---------- Single post ---------- */
 .post-back { font-size: 0.9rem; margin-bottom: 1.5rem; }
-.post-title { font-size: clamp(1.8rem, 3.4vw, 2.4rem); margin-bottom: 0.3em; }
+.post-title { font-size: clamp(1.8rem, 3.4vw, 2.4rem); margin-bottom: 0.3em; max-width: 900px; }
 .post-meta { color: var(--muted); font-size: 0.92rem; margin-bottom: 1.8rem; }
-.post-image { width: 100%; max-height: 440px; object-fit: contain; background: #fff; border-radius: var(--radius); border: 1px solid var(--border); margin-bottom: 2rem; }
-.post-body { font-size: 1.07rem; line-height: 1.8; }
+.post-image { width: 100%; max-width: 900px; max-height: 480px; object-fit: contain; background: #fff; border-radius: var(--radius); border: 1px solid var(--border); margin-bottom: 2rem; }
+.post-body { font-size: 1.1rem; line-height: 1.8; max-width: 900px; }
 .post-body h2 { font-size: 1.4rem; margin: 2.2rem 0 0.7rem; }
 .post-body ul { padding-left: 1.25rem; }
 .post-body li { margin-bottom: 0.7rem; font-size: 0.95rem; line-height: 1.6; }
 .post-body a { word-break: break-word; }
 
 /* ---------- Research cards and dialog ---------- */
-.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 20px; }
 .topic-card {
   display: flex; flex-direction: column; gap: 8px; text-align: left; font: inherit; color: inherit;
   padding: 20px; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); cursor: pointer;
@@ -203,7 +204,7 @@ h2.section-title { font-size: clamp(1.4rem, 2.4vw, 1.7rem); }
 .about-header { display: flex; align-items: center; gap: 24px; margin-bottom: 2rem; }
 .about-photo { width: 160px; border-radius: var(--radius); border: 1px solid var(--border); }
 .about-name { font-family: var(--font-serif); font-size: 1.4rem; font-weight: 600; margin: 0; }
-.people-list { list-style: none; padding: 0; margin: 0; max-width: var(--narrow); }
+.people-list { list-style: none; padding: 0; margin: 0; }
 .people-list li { padding: 10px 0; border-bottom: 1px solid var(--border); }
 .people-note { color: var(--muted); }
 .people-role { display: block; color: var(--muted); font-size: 0.92rem; }
@@ -211,7 +212,7 @@ h2.section-title { font-size: clamp(1.4rem, 2.4vw, 1.7rem); }
 
 /* ---------- Fieldwork ---------- */
 .field-list { display: flex; flex-direction: column; gap: 40px; }
-.field-item { display: grid; grid-template-columns: 360px 1fr; gap: 28px; align-items: start; }
+.field-item { display: grid; grid-template-columns: minmax(320px, 460px) 1fr; gap: 28px; align-items: start; }
 .field-item img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: var(--radius); }
 .field-title { font-size: 1.3rem; }
 @media (max-width: 760px) { .field-item { grid-template-columns: 1fr; gap: 14px; } }
