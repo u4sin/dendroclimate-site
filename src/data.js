@@ -102,7 +102,7 @@ export const talks = [
 ];
 
 export const media = [
-  { outlet: "Daily Excelsior", title: "A spring without rain: Western Himalayas’ driest in four centuries", when: "20 March 2026", href: "https://www.dailyexcelsior.com/a-spring-without-rain-western-himalayas-driest-in-four-centuries/" },
-  { outlet: "Mongabay India", title: "The driest spring in four centuries in the Western Himalayas", when: "16 March 2026", href: "https://india.mongabay.com/2026/03/the-driest-spring-in-four-centuries-in-the-western-himalayas/" },
   { outlet: "The Times of India", title: "Long, dry spring season puts Himalayan rivers under stress", when: "2 March 2026", href: "https://timesofindia.indiatimes.com/science/long-dry-spring-season-puts-himalayan-rivers-under-stress/articleshow/128935852.cms" },
+  { outlet: "Mongabay India", title: "The driest spring in four centuries in the Western Himalayas", when: "16 March 2026", href: "https://india.mongabay.com/2026/03/the-driest-spring-in-four-centuries-in-the-western-himalayas/" },
+  { outlet: "Daily Excelsior", title: "A spring without rain: Western Himalayas’ driest in four centuries", when: "20 March 2026", href: "https://www.dailyexcelsior.com/a-spring-without-rain-western-himalayas-driest-in-four-centuries/" },
 ];
