@@ -6,6 +6,7 @@ const links = [
   { to: "/research", label: "Research" },
   { to: "/publications", label: "Publications" },
   { to: "/fieldwork", label: "Fieldwork" },
+  { to: "/teaching", label: "Teaching" },
   { to: "/blog", label: "Blog" },
   { to: "/aboutme", label: "About" },
   { to: "/contact-cv", label: "Contact" },

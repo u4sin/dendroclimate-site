@@ -41,6 +41,11 @@ export const PAGES = {
     description:
       "Tree-ring sampling campaigns in Lahaul–Spiti, Kashmir and Tungnath in the Western Himalaya.",
   },
+  "/teaching": {
+    title: "Teaching and Outreach | Pushpendra Pandey",
+    description:
+      "Teaching assistantships, student mentoring, conference presentations and media coverage of Pushpendra Pandey's research.",
+  },
   "/contact-cv": {
     title: "Contact and CV | Pushpendra Pandey",
     description:

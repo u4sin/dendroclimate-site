@@ -71,5 +71,37 @@ export const collaborators = [
 // { id, title, desc, href }
 export const resources = [];
 
-// { id, type: 'Course' | 'Outreach', title, desc, media?: { type: 'video', url } }
-export const teachingOutreach = [];
+// Teaching, mentoring, talks and media (source: CV, September 2026).
+export const teaching = [
+  { when: "Spring 2022", role: "Teaching Assistant", course: "Solid Earth", place: "IISER Pune" },
+  { when: "Fall 2021", role: "Teaching Assistant", course: "Climate Science", place: "IISER Pune" },
+  { when: "Fall 2019", role: "Teaching Assistant", course: "Climatology and Geomorphology", place: "University of Lucknow", note: "B.A. and M.A. cohorts" },
+];
+
+export const mentoring = [
+  {
+    when: "Jun–Jul 2025",
+    who: "Archit Dwivedi",
+    role: "B.Tech. summer intern (NIET Noida), hosted at BSIP",
+    topic: "Inferring Early Holocene climatology over South Asia by linear interpolation of PMIP4 Last Glacial Maximum and Mid-Holocene simulations.",
+  },
+  {
+    when: "Apr–Jun 2025",
+    who: "Muskan Yadav",
+    role: "Master’s dissertation trainee, BSIP",
+    topic: "Dendrochronology: assessing the growth response of Cedrus deodara and climate reconstruction from Kashmir.",
+  },
+];
+
+export const talks = [
+  { kind: "Poster", title: "The year 2022 marked an extreme hot drought in the Western Himalayas in over four centuries: tree-ring insights into compound climate extremes and vegetation responses", event: "AGU Fall Meeting, New Orleans", when: "December 2025" },
+  { kind: "Oral", title: "Four centuries of spring drought in the Western Himalayas: tree-ring evidence, atmospheric drivers, and future risks", event: "INTROMET-2025, 30th International Symposium on Tropical Meteorology, IITM Pune", when: "November 2025" },
+  { kind: "Poster", title: "Impacts of Indian Ocean Dipole variability on South Asian summer monsoon rainfall and future projections", event: "AGU Fall Meeting, Washington, D.C.", when: "December 2024" },
+  { kind: "Poster", title: "Dynamics of tree growth vis-à-vis climate change in the Western Himalayas: a dendrochronological approach", event: "ICTS-TIFR, Bengaluru", when: "July 2024" },
+  { kind: "Poster", title: "An erratic shift in the Indian Ocean Dipole and Indian summer monsoon rainfall relationship and periodicity during the last 200 years", event: "AGU Fall Meeting, Chicago", when: "December 2022" },
+];
+
+export const media = [
+  { outlet: "Daily Excelsior", title: "A spring without rain: Western Himalayas’ driest in four centuries", when: "20 March 2026", href: "https://www.dailyexcelsior.com/a-spring-without-rain-western-himalayas-driest-in-four-centuries/" },
+  { outlet: "Mongabay India", title: "The driest spring in four centuries in the Western Himalayas", when: "16 March 2026", href: "https://india.mongabay.com/2026/03/the-driest-spring-in-four-centuries-in-the-western-himalayas/" },
+];

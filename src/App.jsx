@@ -12,6 +12,7 @@ import NotFound from "./pages/NotFound.jsx";
 import Publications from "./pages/Publications.jsx";
 import Fieldwork from "./pages/Fieldwork.jsx";
 import ContactCV from "./pages/ContactCV.jsx";
+import TeachingOutreach from "./pages/TeachingOutreach.jsx";
 
 // The theme follows the visitor's system setting until they choose one with
 // the toggle; the choice is then remembered. index.html applies it before the
@@ -52,7 +53,8 @@ export default function App() {
           <Route path="/blog/:slug" element={<BlogPost />} />
           <Route path="/fieldwork" element={<Fieldwork />} />
           <Route path="/contact-cv" element={<ContactCV />} />
-          {/* Hidden until real content is added: /resources, /teaching-outreach */}
+          <Route path="/teaching" element={<TeachingOutreach />} />
+          {/* Hidden until real content is added: /resources */}
           <Route path="*" element={<NotFound />} />
         </Routes>
       </main>
