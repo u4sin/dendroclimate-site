@@ -10,3 +10,4 @@ id_*
 *.pem
 *.key
 eval*
+Claude outputs/

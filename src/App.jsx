@@ -6,10 +6,8 @@ import Home from './pages/Home.jsx';
 import Research from './pages/Research.jsx';
 import Aboutme from './pages/Aboutme.jsx';
 import Blog from './pages/Blog.jsx';
-import Resources from './pages/Resources.jsx';
 import NotFound from './pages/NotFound.jsx';
 import Publications from './pages/Publications.jsx';
-import TeachingOutreach from './pages/TeachingOutreach.jsx';
 import Fieldwork from './pages/Fieldwork.jsx';
 import ContactCV from './pages/ContactCV.jsx';
 
@@ -34,9 +32,8 @@ export default function App() {
           <Route path="/research" element={<Research />} />
           <Route path="/aboutme" element={<Aboutme />} />
           <Route path="/blog" element={<Blog />} />
-          <Route path="/resources" element={<Resources />} />
+          {/* Hidden until real content is added: /resources, /teaching-outreach */}
           <Route path="/publications" element={<Publications />} />
-          <Route path="/teaching-outreach" element={<TeachingOutreach />} />
           <Route path="/fieldwork" element={<Fieldwork />} />
           <Route path="/contact-cv" element={<ContactCV />} />
           <Route path="*" element={<NotFound />} />

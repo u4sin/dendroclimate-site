@@ -1,13 +1,11 @@
 import Section from '../components/Section.jsx';
-import Card from '../components/Card.jsx';
-import { aboutme } from '../data.js';
 import { collaborators } from '../data.js';
 
 export default function Aboutme() {
   return (
     <Section
       title="Pushpendra Pandey"
-      lead="PhD Candidate, Birbal Sahni Institute of Palaeosciences (BSIP), Lucknow, India"
+      lead="PhD (AcSIR, 2026) · Birbal Sahni Institute of Palaeosciences, Lucknow"
     >
        <div className="about-header">
         <img
@@ -21,8 +19,8 @@ export default function Aboutme() {
         My research integrates dendroclimatology, climate modeling, and atmospheric circulation studies
         to understand hydroclimate variability in the Western Himalayas. I combine tree-ring data with
         observational records and climate simulations to reconstruct long-term precipitation histories
-        and investigate the dynamics of Western Disturbances. These insights help assess how large-scale
-        teleconnections and future warming will impact regional water security.
+        and investigate the dynamics of Western Disturbances. This work helps me assess how large-scale
+        teleconnections and future warming will affect regional water security.
       </p>
       </div>
       </div>

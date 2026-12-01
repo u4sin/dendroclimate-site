@@ -2,10 +2,8 @@ import Hero from '../components/Hero.jsx';
 import Section from '../components/Section.jsx';
 import Card from '../components/Card.jsx';
 import ImageGrid from '../components/ImageGrid.jsx';
-import AudioPlayer from '../components/AudioPlayer.jsx';
 import WorldMap from '../components/WorldMap.jsx';
-import StatStrip from '../components/StatStrip.jsx';
-import { hero, highlights, gallery, stats } from '../data.js';
+import { hero, highlights, gallery } from '../data.js';
 import { useState, useRef } from "react";
 
 
@@ -23,9 +21,8 @@ export default function Home() {
     <div className="home-page">
       <Hero {...hero} />
 
-      <Section id="research" title="What we do, and why"
-        lead="I study how the climate has changed in the Western Himalayas over the past few centuries and what it means for our future. By analyzing the annual growth rings of Himalayan trees, we reconstruct long records of rainfall and drought. These tree-ring archives reveal stories that weather instruments cannot — showing how Western Disturbances, ocean–atmosphere patterns like El Niño, and long-term warming shape water availability in this fragile mountain region.
-              Our recent work indicates that 2022 was the driest pre-monsoon season in the last 400 years, underscoring the increasing severity of climate extremes in the Himalayas. Alongside fieldwork, I use modern climate models to test predictions of droughts and extremes, bridging the past and the future of Himalayan hydroclimate.">
+      <Section id="research" title="My research"
+        lead="I study how the climate of the Western Himalaya has changed over the past several centuries and what that implies for the future. From the annual growth rings of Himalayan conifers, I reconstruct long records of precipitation and drought that extend well beyond the instrumental period. These archives show how Western Disturbances, ocean–atmosphere modes such as El Niño, and long-term warming shape water availability in this mountain region. My recent work shows that the spring of 2022 was the driest in nearly four centuries in the Western Himalaya. Alongside fieldwork, I use climate models to test how well they reproduce droughts and extremes, linking the past and the future of Himalayan hydroclimate.">
         <div className="grid">
           {highlights.map(h => (
             <div key={h.id} className="card-home span-feature">
@@ -60,17 +57,15 @@ export default function Home() {
         <ImageGrid items={gallery} />
       </Section>
 
-      <Section id="travel" title="Where we’ve been" lead="Field sites across the globe.">
+      <Section id="travel" title="Field sites and collaborations" lead="Where I have sampled trees and where I collaborate.">
         <WorldMap points={[
-          { id: 'p1', lat: 32.75, lng: 76.75, label: 'Udaipur Expedition' },
-          { id: 'p2', lat: 34.20, lng: 74.35, label: 'Kashmir Network' },
-          { id: 'p3', lat: 35.93, lng: -84.31, label: 'ORNL Collaboration' },
+          { id: 'p1', lat: 32.75, lng: 76.75, label: 'Lahaul–Spiti field sites (2023)' },
+          { id: 'p2', lat: 34.20, lng: 74.35, label: 'Kashmir field sites (2024)' },
+          { id: 'p4', lat: 30.49, lng: 79.22, label: 'Tungnath field sites (2024)' },
+          { id: 'p3', lat: 35.93, lng: -84.31, label: 'Collaboration: Oak Ridge National Laboratory, USA' },
         ]} />
       </Section>
 
-{/*       <Section id="stats" title="By the numbers"> */}
-{/*         <StatStrip items={stats} /> */}
-{/*       </Section> */}
     </div>
   );
 }

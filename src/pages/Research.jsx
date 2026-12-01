@@ -11,7 +11,7 @@ export default function Research() {
       title: "Tree-Ring Reconstructions",
       text: "Developing multi-century chronologies of Cedrus deodara and Pinus wallichiana to reconstruct pre-monsoon precipitation and identify drought extremes.",
       details:
-        "Tree-ring reconstructions provide long-term hydroclimate records, allowing us to identify historical droughts and pluvial periods, and analyze their impact on Himalayan ecosystems.",
+        "Tree-ring reconstructions provide long-term hydroclimate records. I use them to identify historical droughts and pluvial periods and to analyse their effects on Himalayan ecosystems.",
       img: "./images/icons/tr.jpg",
       icon: <Zap size={22} />,
     },
@@ -19,15 +19,15 @@ export default function Research() {
       title: "Western Disturbances & Snow–Rain Variability",
       text: "Investigating how winter westerlies shape the hydrological cycle, with implications for agriculture, glaciers, and river flows.",
       details:
-        "Western Disturbances drive winter precipitation and snowpack formation. Understanding their variability is key for flood risk management and glacier health.",
+        "Western Disturbances drive winter precipitation and snowpack formation. Their variability matters for flood risk management and glacier health.",
       img: "./images/icons/hs.jpg",
       icon: <CloudSnow size={22} />,
     },
     {
       title: "Hydroclimate Extremes",
-      text: "Detecting multidecadal droughts and pluvial phases, including the finding that 2000–2022 was the driest two-decade span in the past four centuries.",
+      text: "Detecting multidecadal droughts and pluvial phases, including the finding that the spring of 2022 was the driest in nearly four centuries.",
       details:
-        "Using long-term reconstructions, we identify extreme events that affect agriculture, river flows, and water security, providing insights into potential future risks.",
+        "Using long-term reconstructions, I identify extreme events that affect agriculture, river flows, and water security, providing insights into potential future risks.",
       img: "./images/icons/dr.jpg",
       icon: <Activity size={22} />,
     },
@@ -41,9 +41,9 @@ export default function Research() {
     },
     {
       title: "Climate Modeling & S2S Prediction",
-      text: "Working with CMIP5/6 and CORDEX ensembles to evaluate how well models capture Himalayan hydroclimate and exploring subseasonal-to-seasonal forecasting as a “big data” problem.",
+      text: "Assessing how well CMIP5/6 and CORDEX ensembles capture Himalayan hydroclimate and exploring subseasonal-to-seasonal forecasting as a “big data” problem.",
       details:
-        "We combine climate model outputs with observational and proxy data to assess model skill and explore subseasonal-to-seasonal forecasts for water resource planning.",
+        "I combine climate model outputs with observational and proxy data to assess model skill and explore subseasonal-to-seasonal forecasts for water resource planning.",
       img: "./images/icons/RCP8.5.png",
       icon: <LineSquiggleIcon size={22} />,
     },
@@ -52,9 +52,9 @@ export default function Research() {
   const recentFindings = [
     {
       title: "Tree-Ring Evidence",
-      text: "Tree-ring evidence identifies 2022 as the driest spring season in 400 years.",
+      text: "Tree-ring evidence identifies 2022 as the driest spring season in nearly four centuries in the Western Himalayas.",
       details:
-        "By analyzing Cedrus deodara and Pinus wallichiana chronologies, we reconstructed centuries of hydroclimate variability. The year 2022 stands out as an extreme drought event, unprecedented in the last 400 years of Himalayan history.",
+        "From Cedrus deodara and Pinus wallichiana chronologies, I reconstructed centuries of spring hydroclimate variability. The spring of 2022 stands out as the driest in nearly four centuries in the Western Himalayas.",
       img: "./images/TRE.png",
       icon: <Zap size={22} />,
     },
@@ -70,7 +70,7 @@ export default function Research() {
       title: "Western Disturbances",
       text: "Western Disturbances emerge as a dominant driver of pre-monsoon precipitation.",
       details:
-        "Winter westerlies play a crucial role in Himalayan snowpack and spring rainfall. Their variability has direct consequences for agriculture, river flows, and glacier health.",
+        "Winter westerlies supply much of the Himalayan snowpack and spring rainfall. Their variability has direct consequences for agriculture, river flows, and glacier health.",
       img: "./images/icons/wd.jpg",
       icon: <CloudSnow size={22} />,
     },

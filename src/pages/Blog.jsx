@@ -7,7 +7,7 @@ const blogPosts = [
     subtitle:
       "How centuries-old Himalayan trees reveal past droughts and climate extremes.",
     content:
-      "Tree-ring analysis allows reconstruction of centuries of hydroclimate variability. By studying Cedrus deodara and Pinus wallichiana, we uncover past droughts, extremes, and climate patterns, helping us understand present and future Himalayan water security.",
+      "Tree-ring analysis allows reconstruction of centuries of hydroclimate variability. By studying Cedrus deodara and Pinus wallichiana, I uncover past droughts, extremes, and climate patterns, helping us understand present and future Himalayan water security.",
     img: "./images/icons/bcd.JPG",
   },
   {
@@ -19,10 +19,10 @@ const blogPosts = [
     img: "./images/icons/hs.jpg",
   },
   {
-    title: "2022: Most severe Drought in last 4 Centuries",
+    title: "2022: The Driest Spring in Nearly Four Centuries",
     subtitle: "What recent extremes tell us about the future.",
     content:
-      "The spring of 2022 marked the driest 400-year period in Himalayan history. Tree-ring chronologies reveal the severity and frequency of past droughts, emphasizing the need for climate resilience strategies.",
+      "The spring of 2022 was the driest in nearly four centuries in the Western Himalayas. Tree-ring chronologies reveal the severity and frequency of past droughts, emphasizing the need for climate resilience strategies.",
     img: "./images/FMAM.png",
   },
   {
@@ -30,7 +30,7 @@ const blogPosts = [
     subtitle:
       "Understanding subseasonal-to-seasonal forecasts, teleconnections, and Himalayan resilience.",
     content:
-      "By combining tree-ring reconstructions with CMIP5/6 and CORDEX climate models, we explore how teleconnections and subseasonal forecasts can inform future water security and climate resilience strategies.",
+      "By combining tree-ring reconstructions with CMIP5/6 and CORDEX climate models, I explore how teleconnections and subseasonal forecasts can inform future water security and climate resilience strategies.",
     img: "./images/icons/RCP8.5.png",
   },
 ];

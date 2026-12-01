@@ -4,7 +4,7 @@ import { resources } from '../data.js';
 
 export default function Resources() {
   return (
-    <Section title="Resources" lead="Data, code, and links.">
+    <Section title="Resources" lead="Data, code, and tools from my research.">
       <div className="grid">
         {resources.map(r => (
           <div key={r.id} className="card" style={{ gridColumn: 'span 6' }}>
