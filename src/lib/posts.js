@@ -11,34 +11,23 @@
 //   summary: ...
 //   image: /images/...   (optional)
 //   imageAlt: ...        (optional)
+//   ogImage: /og/...     (optional, 1200x630 share image)
+//   order: 1             (optional; sorts posts that share a date)
 //   ---
 import { marked } from "marked";
+import { parse } from "./frontmatter.js";
 
 const published = import.meta.glob("../posts/*.md", { query: "?raw", import: "default", eager: true });
 const drafts = import.meta.env.DEV
   ? import.meta.glob("../posts/drafts/*.md", { query: "?raw", import: "default", eager: true })
   : {};
 
-function parse(raw) {
-  const m = raw.match(/^---\r?\n([\s\S]*?)\r?\n---\r?\n?([\s\S]*)$/);
-  if (!m) return null;
-  const meta = {};
-  for (const line of m[1].split(/\r?\n/)) {
-    const i = line.indexOf(":");
-    if (i < 0) continue;
-    let v = line.slice(i + 1).trim();
-    if (/^".*"$/.test(v)) v = v.slice(1, -1);
-    meta[line.slice(0, i).trim()] = v;
-  }
-  return { ...meta, body: m[2] };
-}
-
 const all = [
   ...Object.values(published).map((raw) => ({ ...parse(raw), status: "published" })),
   ...Object.values(drafts).map((raw) => ({ ...parse(raw), status: "draft" })),
 ]
   .filter((p) => p.slug)
-  .sort((a, b) => (a.date < b.date ? 1 : -1));
+  .sort((a, b) => (a.date !== b.date ? (a.date < b.date ? 1 : -1) : (Number(a.order) || 99) - (Number(b.order) || 99)));
 
 export function getPosts() {
   return all;

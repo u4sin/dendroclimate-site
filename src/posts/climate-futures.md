@@ -4,7 +4,9 @@ slug: climate-futures
 date: 2026-12-01
 summary: How long tree-ring records can be used to test climate models and improve predictions for the Himalaya.
 image: /images/icons/RCP8.5.png
-imageAlt: Climate model projection map
+imageAlt: Climate model simulations of precipitation anomalies, 1850 to 2100
+ogImage: /og/climate-futures.jpg
+order: 4
 ---
 
 Tree rings tell us about the past. Much of the practical demand for climate science, however, concerns the future: how much snow will fall in coming decades, how often droughts will recur, and whether we can anticipate a dry season a few weeks or months ahead. This post describes how I connect the two.

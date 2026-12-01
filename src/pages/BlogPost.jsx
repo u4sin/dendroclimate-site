@@ -1,11 +1,20 @@
+import { useEffect } from "react";
 import { Link, useParams } from "react-router-dom";
 import Section from "../components/Section";
 import NotFound from "./NotFound";
 import { getPost, formatDate } from "../lib/posts";
+import { setMeta } from "../components/PageMeta";
+import { postMeta } from "../seo";
 
 export default function BlogPost() {
   const { slug } = useParams();
   const post = getPost(slug);
+  useEffect(() => {
+    if (post) {
+      const m = postMeta(post);
+      setMeta(m.title, m.description);
+    }
+  }, [post]);
   if (!post) return <NotFound />;
 
   return (

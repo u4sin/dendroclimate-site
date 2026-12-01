@@ -4,7 +4,9 @@ slug: the-story-in-tree-rings
 date: 2026-12-01
 summary: How centuries-old Himalayan conifers record past droughts, and how I turn their rings into a climate record.
 image: /images/icons/bcd.JPG
-imageAlt: Increment cores from Himalayan conifers
+imageAlt: Increment borer with an extracted core from a Himalayan conifer
+ogImage: /og/the-story-in-tree-rings.jpg
+order: 1
 ---
 
 Instrumental weather records in the Western Himalaya are short and sparse, and few stations sit at the altitudes where snow accumulates and rivers begin. If I want to know whether a recent drought is unusual, a few decades of observations cannot answer the question. Trees can.

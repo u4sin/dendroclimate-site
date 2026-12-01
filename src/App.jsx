@@ -2,6 +2,7 @@ import { useState, useEffect } from 'react';
 import { Routes, Route } from 'react-router-dom';
 import Navbar from './components/Navbar.jsx';
 import Footer from './components/Footer.jsx';
+import PageMeta from './components/PageMeta.jsx';
 import Home from './pages/Home.jsx';
 import Research from './pages/Research.jsx';
 import Aboutme from './pages/Aboutme.jsx';
@@ -26,6 +27,7 @@ export default function App() {
 
   return (
     <div className="app">
+      <PageMeta />
       <Navbar theme={theme} toggleTheme={toggleTheme} />
       <main>
         <Routes>

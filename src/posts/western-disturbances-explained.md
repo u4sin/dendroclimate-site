@@ -4,7 +4,9 @@ slug: western-disturbances-explained
 date: 2026-12-01
 summary: Why winter storms that travel from the west matter so much for water in the Himalaya and northern India.
 image: /images/icons/hs.jpg
-imageAlt: Snow-covered Himalayan slopes
+imageAlt: Snow-covered Himalayan peak at sunset
+ogImage: /og/western-disturbances-explained.jpg
+order: 2
 ---
 
 When people think of rain in India, they think of the summer monsoon. In the Western Himalaya, however, much of the year's snow arrives in winter and spring, carried by weather systems that travel from the west. These are Western Disturbances, and they shape the water supply of a large part of northern India.

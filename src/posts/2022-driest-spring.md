@@ -5,6 +5,8 @@ date: 2026-12-01
 summary: What a 396-year tree-ring reconstruction from Lahaul reveals about the spring drought of 2022 and the drying of recent decades.
 image: /images/FMAM.png
 imageAlt: Reconstructed February to May precipitation for Lahaul, 1627 to 2022
+ogImage: /og/2022-driest-spring.jpg
+order: 3
 ---
 
 In the spring of 2022, the Western Himalaya received far less precipitation than usual. A natural question followed: how unusual was this? Instrumental records cannot answer that question on their own, because they are too short. My colleagues and I turned to tree rings.
