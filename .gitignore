@@ -5,3 +5,8 @@ build/
 .env.*
 .DS_Store
 .astro/
+.idea/
+id_*
+*.pem
+*.key
+eval*
