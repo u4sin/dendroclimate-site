@@ -181,6 +181,7 @@ h2.section-title { font-size: clamp(1.4rem, 2.4vw, 1.7rem); }
 .post-body ul { padding-left: 1.25rem; }
 .post-body li { margin-bottom: 0.7rem; font-size: 0.95rem; line-height: 1.6; }
 .post-body a { word-break: break-word; }
+.post-body img { display: block; width: 100%; height: auto; background: #fff; border: 1px solid var(--border); border-radius: var(--radius); margin: 1.5rem 0 0.5rem; }
 
 /* ---------- Research cards and dialog ---------- */
 .card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 20px; }
